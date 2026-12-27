@@ -1,0 +1,1 @@
+IMPORTANT: A file named .env was present in the supplied upload, but it is a WPS/Word document rather than a plain-text environment file. It has intentionally NOT been included in the project ZIP. Create your own plain-text .env from .env.example and add your API key privately.
